@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
+
+  --font-size: 15px;
+  --font-weight-min: 400px;
+  --font-weight-max: 700px;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    font-size: 100%;
+}
+
+body {
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--slate-300);
+    padding: 1rem; 
+    gap: 20px;
+}
+
+.container {
+    background-color: var(--white);
+    padding: 15px 2%;
+
+    border: 1px solid #fff;
+    border-radius: 12px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+
+    width: 100%;
+    max-width: 195px;
+    
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 254;
+    text-align: center;
+}
+
+.content h1 {
+    letter-spacing: 2.5;
+    line-height: 1.29;
+    text-align: center;
+    font-size: var(--font-size);
+    margin-top: 10px;
+
+}
+
+.content p {
+    letter-spacing: 2.5;
+    line-height: 1.29;
+    text-align: center;
+    font-size: 10px;
+    color: var(--slate-500);
+
+}
+
+.qrcode-content img {
+    display: block;
+    
+    object-fit: cover;
+    height: auto;
+    border-radius: 0.75rem;
+    width: 100%;
+    max-width: 288px;
+    
+
+
+}
+
+
+.attribution{ 
+    font-size: 0.6875rem; text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+}
